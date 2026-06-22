@@ -1,0 +1,40 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# next
+/.next/
+/out/
+next-env.d.ts
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# env (never commit secrets: Moadian keys, DB url, Kavenegar key)
+.env
+.env.local
+.env*.local
+
+# per-install generated session secret (must stay unique to each machine)
+.auth-secret
+
+# drizzle
+/drizzle/meta
+
+# local embedded postgres (PGlite) dev data
+/.pglite-data
+
+# testing
+/coverage
+
+# fonts are committed (Vazirmatn body + El Messiri display) so the app ships offline-ready

@@ -1,0 +1,12 @@
+<svg width="512" height="512" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Euphoria">
+  <!-- Euphoria hero mark — Persian firouzeh (turquoise) glazed tile with gold rim.
+       Use sparingly: packaging, showroom hero pieces, special editions. -->
+  <polygon points="32,6 54.5,19 54.5,45 32,58 9.5,45 9.5,19" fill="#1f8f86" stroke="#c9a24b" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="14" y1="20" x2="22" y2="15" stroke="#7fd8cd" stroke-width="2.6" stroke-linecap="round"/>
+  <g fill="#ffffff">
+    <rect x="24" y="20" width="4.6" height="24" rx="1"/>
+    <rect x="24" y="20" width="16" height="4.6" rx="1"/>
+    <rect x="24" y="29.7" width="12" height="4.6" rx="1"/>
+    <rect x="24" y="39.4" width="16" height="4.6" rx="1"/>
+  </g>
+</svg>

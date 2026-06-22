@@ -1,0 +1,8 @@
+node_modules/
+release/
+*.log
+
+# NEVER commit or ship the vendor's private signing key — it mints licenses.
+vendor-keys/
+# A specific shop's activated license (machine-local).
+license.key

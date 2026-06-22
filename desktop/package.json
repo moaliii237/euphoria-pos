@@ -1,0 +1,42 @@
+{
+  "name": "euphoria-desktop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Euphoria - tile & ceramics shop management (desktop edition)",
+  "author": "Euphoria",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "icon": "node scripts/make-icon.mjs",
+    "pack:app": "cd ../app && npm run build && node scripts/pack-standalone.mjs",
+    "dist": "npm run icon && electron-builder --win nsis",
+    "dist:dir": "npm run icon && electron-builder --win dir"
+  },
+  "devDependencies": {
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.euphoria.crm",
+    "productName": "Euphoria",
+    "copyright": "Euphoria",
+    "directories": { "output": "release", "buildResources": "build" },
+    "files": ["main.js", "preload.js", "license.js", "license.html"],
+    "extraResources": [
+      { "from": "../app/.next/standalone", "to": "server" }
+    ],
+    "asar": true,
+    "win": {
+      "target": [{ "target": "nsis", "arch": ["x64"] }],
+      "artifactName": "Euphoria-Setup-${version}.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Euphoria"
+    }
+  }
+}

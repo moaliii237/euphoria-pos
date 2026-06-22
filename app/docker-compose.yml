@@ -1,0 +1,18 @@
+# Local Postgres for development. Run: docker compose up -d
+# Then DATABASE_URL=postgres://kashi:kashi@localhost:5432/kashi
+services:
+  db:
+    image: postgres:17-alpine
+    container_name: kashi-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: kashi
+      POSTGRES_PASSWORD: kashi
+      POSTGRES_DB: kashi
+    ports:
+      - "5432:5432"
+    volumes:
+      - kashi-pgdata:/var/lib/postgresql/data
+
+volumes:
+  kashi-pgdata:
